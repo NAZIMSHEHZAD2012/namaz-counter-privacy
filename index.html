@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Namaz Counter (pk.namazcounter.app)</title>
+  <meta name="description" content="Official Google Play-compliant Privacy Policy for Namaz Counter (pk.namazcounter.app), developed by Dastak Do. Zero data collection, 100% offline-first Islamic prayer tracking." />
+  <meta name="theme-color" content="#0D5C3A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0D5C3A;
+      --primary-dark: #083b25;
+      --primary-light: #167a4f;
+      --accent-gold: #c59b27;
+      --bg-warm: #f8faf8;
+      --surface: #ffffff;
+      --surface-subtle: #f1f7f3;
+      --border-color: #dbe7df;
+      --text-main: #192a21;
+      --text-muted: #536b5c;
+      --text-soft: #7a9182;
+      --badge-bg: #e2f2e8;
+      --badge-text: #0d5c3a;
+      --shadow-sm: 0 1px 3px rgba(13, 92, 58, 0.08);
+      --shadow-md: 0 4px 14px rgba(13, 92, 58, 0.1);
+      --shadow-lg: 0 10px 28px rgba(13, 92, 58, 0.14);
+      --font-en: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-ur: 'Noto Nastaliq Urdu', 'Amiri', serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-warm);
+      color: var(--text-main);
+      font-family: var(--font-en);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 60px;
+    }
+
+    body.lang-ur {
+      font-family: var(--font-ur);
+      line-height: 2.2;
+      font-size: 17px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Navigation Bar */
+    header.site-header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 36px 0 30px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 2px solid var(--accent-gold);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .brand-text h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .brand-text .app-id {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.82);
+      font-family: monospace;
+      margin-top: 2px;
+    }
+
+    /* Language Switcher */
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 30px;
+      padding: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: rgba(255, 255, 255, 0.85);
+      padding: 8px 18px;
+      border-radius: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      font-family: var(--font-en);
+    }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--primary-dark);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .lang-btn:hover:not(.active) {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      background: rgba(0, 0, 0, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .meta-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    /* Key Guarantees Banner */
+    .guarantees-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 28px 0;
+    }
+
+    .guarantee-card {
+      background: var(--surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .guarantee-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary-light);
+    }
+
+    .guarantee-icon {
+      font-size: 30px;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .guarantee-card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .guarantee-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Main Policy Content */
+    main.policy-content {
+      margin-top: 10px;
+    }
+
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .policy-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--surface-subtle);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .policy-section h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 20px 0 8px;
+    }
+
+    .policy-section p {
+      margin-bottom: 14px;
+      color: var(--text-main);
+    }
+
+    .policy-section ul, .policy-section ol {
+      margin: 12px 0 16px 24px;
+      color: var(--text-main);
+    }
+
+    body.lang-ur .policy-section ul, body.lang-ur .policy-section ol {
+      margin: 12px 24px 16px 0;
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+    }
+
+    /* Highlight Badges & Alerts */
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1px solid rgba(13, 92, 58, 0.2);
+    }
+
+    .alert-box {
+      background: var(--surface-subtle);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 12px 12px 0;
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+
+    body.lang-ur .alert-box {
+      border-left: none;
+      border-right: 4px solid var(--primary);
+      border-radius: 12px 0 0 12px;
+    }
+
+    .alert-box strong {
+      color: var(--primary-dark);
+    }
+
+    /* Comparison & Permission Tables */
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 20px 0;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    body.lang-ur table.data-table {
+      text-align: right;
+    }
+
+    table.data-table th {
+      background: #f0f6f2;
+      color: var(--primary-dark);
+      padding: 12px 16px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    table.data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #edf2ee;
+      vertical-align: top;
+    }
+
+    table.data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.data-table tr:hover td {
+      background: #fafdfb;
+    }
+
+    code {
+      background: #edf3ef;
+      color: #0b4f31;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    /* Footer */
+    footer.site-footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-color);
+      color: var(--text-soft);
+      font-size: 13px;
+    }
+
+    footer.site-footer a {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    /* Print styles */
+    @media print {
+      body { background: #ffffff; color: #000000; font-size: 12pt; }
+      header.site-header { background: none; color: #000000; padding: 0; box-shadow: none; border-bottom: 2px solid #000; }
+      .brand-icon, .lang-switcher, .guarantees-grid { display: none; }
+      .policy-section { border: none; box-shadow: none; padding: 10px 0; }
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .header-top { flex-direction: column; align-items: flex-start; }
+      .lang-switcher { align-self: flex-start; }
+      .policy-section { padding: 20px 16px; }
+      .policy-section h2 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="lang-en" id="docBody">
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand-group">
+          <div class="brand-icon">🕌</div>
+          <div class="brand-text">
+            <h1 id="appTitle">Namaz Counter</h1>
+            <div class="app-id">pk.namazcounter.app</div>
+          </div>
+        </div>
+
+        <nav class="lang-switcher" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" id="btnEn" onclick="switchLanguage('en')">English</button>
+          <button type="button" class="lang-btn" id="btnUr" onclick="switchLanguage('ur')">اردو (Urdu)</button>
+        </nav>
+      </div>
+
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-label" id="lblDev">Developer Identity</span>
+          <span class="meta-value">Dastak Do</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label" id="lblPackage">Application ID</span>
+          <span class="meta-value"><code>pk.namazcounter.app</code></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label" id="lblDate">Effective Date</span>
+          <span class="meta-value" id="valDate">November 26, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label" id="lblContact">Official Contact</span>
+          <span class="meta-value"><a href="mailto:dev@namazcounter.app" style="color: #ffffff; text-decoration: underline;">dev@namazcounter.app</a></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Core Guarantees Banner -->
+  <div class="container">
+    <div class="guarantees-grid">
+      <div class="guarantee-card">
+        <span class="guarantee-icon">🛡️</span>
+        <h3 id="gTitle1">Zero Data Collection</h3>
+        <p id="gDesc1">No data leaves your phone. We operate zero cloud servers and do not gather personal records.</p>
+      </div>
+      <div class="guarantee-card">
+        <span class="guarantee-icon">🚫</span>
+        <h3 id="gTitle2">No Ads or Trackers</h3>
+        <p id="gDesc2">Free from advertising networks, Firebase Analytics, Facebook SDK, and commercial tracking.</p>
+      </div>
+      <div class="guarantee-card">
+        <span class="guarantee-icon">📱</span>
+        <h3 id="gTitle3">100% Offline-First</h3>
+        <p id="gDesc3">Prayer records, profiles, and accurate solar time calculations execute purely on your device hardware.</p>
+      </div>
+      <div class="guarantee-card">
+        <span class="guarantee-icon">👨‍👩‍👧‍👦</span>
+        <h3 id="gTitle4">Family & Kids Safe</h3>
+        <p id="gDesc4">Compliant with COPPA and Google Play Families Policy. Completely private and safe for all ages.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content Container -->
+  <div class="container">
+    <main class="policy-content" id="policyContent">
+      <!-- Dynamic English or Urdu content inserted by script -->
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p><strong>Namaz Counter (نماز کاؤنٹر)</strong> • Package: <code>pk.namazcounter.app</code> • Version 1.1.1</p>
+        <p>Powered by <strong>Dastak Do</strong> • Official Email: <a href="mailto:dev@namazcounter.app">dev@namazcounter.app</a></p>
+        <p style="margin-top: 8px;">Official GitHub Policy Repository: <a href="https://github.com/NAZIMSHEHZAD2012/namaz-counter-privacy" target="_blank" rel="noopener">NAZIMSHEHZAD2012/namaz-counter-privacy</a></p>
+        <p style="margin-top: 8px; color: var(--text-soft); font-size: 11px;">Complies with Google Play Developer Program Policies, Google Play Families Policy, and COPPA.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const contentEn = `
+      <section class="policy-section">
+        <h2><span>📌</span> 1. Introduction and Core Philosophy</h2>
+        <p>Welcome to <strong>Namaz Counter</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;the App&rdquo;), developed and published by <strong>Dastak Do</strong>. Namaz Counter is an offline-first Islamic prayer tracking, spiritual habit builder, and accurate prayer time calculation application designed to support Muslims worldwide in observing their daily prayers.</p>
+        
+        <div class="alert-box">
+          <strong>Fundamental Privacy Principle:</strong> Worship is a sacred, private relationship between a believer and their Creator. We hold user privacy as an absolute trust. Namaz Counter does not collect, record, harvest, transmit, rent, or sell any personal data or prayer records.
+        </div>
+
+        <p>The application is intentionally engineered with a <strong>100% local-first architecture</strong>. There are no user accounts, no login screens, no mandatory registrations, and no cloud databases. All features work seamlessly offline without requiring an internet connection.</p>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🚫</span> 2. Information We Do NOT Collect</h2>
+        <p>To ensure full transparency in accordance with Google Play Developer Program Policies, we explicitly disclose the categories of data that are never collected or processed by us:</p>
+        <ul>
+          <li><strong>No Personal Identification:</strong> We do not collect names, email addresses, phone numbers, home addresses, or national identity numbers.</li>
+          <li><strong>No Cloud Credentials:</strong> We do not require passwords, user accounts, social media logins, or single sign-on (SSO).</li>
+          <li><strong>No Financial or Payment Data:</strong> Namaz Counter contains no paid subscriptions, in-app billing, or credit card handling.</li>
+          <li><strong>No Device Identifiers:</strong> We do not collect Android Advertising IDs (AAID), IMEI numbers, MAC addresses, hardware serials, or persistent device fingerprints.</li>
+          <li><strong>No Third-Party Analytics:</strong> We do not embed telemetry frameworks such as Google Analytics, Firebase Analytics, Facebook SDK, Adjust, or AppsFlyer.</li>
+          <li><strong>No Advertising SDKs:</strong> We do not serve advertisements, nor do we partner with any advertising exchanges (e.g., Google AdMob, Unity Ads, AppLovin).</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>💾</span> 3. Information Handled Strictly on Your Device</h2>
+        <p>All data generated while using Namaz Counter is stored solely on your physical device inside the application&rsquo;s private sandboxed directories. This data never leaves your smartphone:</p>
+
+        <h3>3.1. User Profiles &amp; Avatars</h3>
+        <p>Users can create one or multiple profiles (e.g., for personal use or family members). Each profile can store a name, avatar emoji, theme color, and an optional profile photo. These photos are chosen by the user through the Android Photo Picker, cropped and subsampled locally, and saved directly to the app&rsquo;s internal private folder (<code>context.filesDir/profile_photos/</code>). Photos are never uploaded or analyzed.</p>
+
+        <h3>3.2. Prayer Records &amp; Attendance Logs</h3>
+        <p>The app records attendance marks for daily Obligatory prayers (Fajr, Dhuhr, Asr, Maghrib, Isha), Sunnah prayers, Witr, Takbeer-e-Oola confirmations, prayer streaks, milestone badges, and earned points. This data is managed locally in an encrypted Room SQLite database (<code>namaz_counter_db</code>).</p>
+
+        <h3>3.3. Location Data &amp; Astronomical Calculations</h3>
+        <p>Namaz Counter requires your geographic coordinates (latitude and longitude) strictly to calculate accurate prayer times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) based on established solar calculation methods (such as Karachi, Muslim World League, Umm al-Qura, ISNA, Egypt, etc.).</p>
+        <ul>
+          <li><strong>Foreground-Only Access:</strong> Location permissions are accessed only while the app is active and when you explicitly tap &ldquo;Use My Location&rdquo; in settings.</li>
+          <li><strong>No Background Tracking:</strong> The app never tracks or records your location in the background.</li>
+          <li><strong>Zero Transmission:</strong> Coordinates are saved locally in private DataStore preferences. They are never sent to external servers or third parties.</li>
+          <li><strong>Offline Alternative:</strong> Location permissions are completely optional. You can select your city from an offline list of pre-configured cities or manually type latitude and longitude coordinates without granting GPS access.</li>
+        </ul>
+
+        <h3>3.4. Audio Files &amp; Custom Adhan Imports</h3>
+        <p>The app provides built-in prayer call (Adhan) audio files and tones. Additionally, users may import custom audio recordings (e.g., a preferred Adhan recording) from their device storage via the Android Storage Access Framework. Imported files are copied exclusively to the app&rsquo;s private audio folder (<code>context.filesDir/prayer-sounds/</code>).</p>
+
+        <h3>3.5. Local Backups &amp; PDF Exports</h3>
+        <p>Users can create local JSON backup archives of their prayer logs or generate monthly/yearly attendance summary PDF reports. Backups and reports are generated entirely on-device and saved only to user-chosen local folders via Android&rsquo;s Storage Access Framework. No cloud synchronization takes place.</p>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🔑</span> 4. Device Permissions and User Benefits</h2>
+        <p>Namaz Counter requests only the minimal set of Android system permissions essential to deliver its core religious utility:</p>
+        
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Permission Name</th>
+                <th>System Constant</th>
+                <th>Exact Purpose &amp; User Benefit</th>
+                <th>Requirement</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Exact Alarms</strong></td>
+                <td><code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>Triggers accurate prayer notifications and Adhan alarms precisely at scheduled prayer times.</td>
+                <td>System</td>
+              </tr>
+              <tr>
+                <td><strong>Post Notifications</strong></td>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Displays prayer reminders and daily spiritual inspirational messages on Android 13+.</td>
+                <td>Optional (User Prompted)</td>
+              </tr>
+              <tr>
+                <td><strong>Foreground Service (Media)</strong></td>
+                <td><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+                <td>Ensures smooth and uninterrupted playback of Adhan and prayer audio alerts when triggered.</td>
+                <td>System</td>
+              </tr>
+              <tr>
+                <td><strong>Precise Location</strong></td>
+                <td><code>ACCESS_FINE_LOCATION</code></td>
+                <td>Provides exact latitude and longitude for pinpoint astronomical prayer time computation.</td>
+                <td>Optional (User Prompted)</td>
+              </tr>
+              <tr>
+                <td><strong>Approximate Location</strong></td>
+                <td><code>ACCESS_COARSE_LOCATION</code></td>
+                <td>Provides approximate city coordinates for prayer time calculations if fine GPS is declined.</td>
+                <td>Optional (User Prompted)</td>
+              </tr>
+              <tr>
+                <td><strong>Device Reboot</strong></td>
+                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>Restores prayer alarms automatically when the device is restarted.</td>
+                <td>System</td>
+              </tr>
+              <tr>
+                <td><strong>Vibration</strong></td>
+                <td><code>VIBRATE</code></td>
+                <td>Vibrates the device during prayer alerts to notify the user in silent mode.</td>
+                <td>System</td>
+              </tr>
+              <tr>
+                <td><strong>Wake Lock</strong></td>
+                <td><code>WAKE_LOCK</code></td>
+                <td>Awakens the device processor briefly at prayer time to sound the scheduled alarm.</td>
+                <td>System</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🤝</span> 5. Third-Party Services and Data Sharing</h2>
+        <p>Namaz Counter maintains a strict policy regarding third parties:</p>
+        <ul>
+          <li><strong>No Third-Party Sharing:</strong> We do not share, sell, rent, license, or disclose any user data to any external business, advertiser, research firm, or cloud vendor.</li>
+          <li><strong>No Embedded Third-Party Code:</strong> The application contains no advertising SDKs, no behavioral trackers, and no external tracking pixels.</li>
+          <li><strong>External Web Links:</strong> When clicking external links (such as this Privacy Policy page on GitHub Pages), your default browser will open. Your browsing on GitHub is governed by GitHub&rsquo;s Privacy Statement.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🗑️</span> 6. Data Retention, Security, and Permanent Deletion</h2>
+        <h3>6.1. Retention</h3>
+        <p>Your records reside on your device hardware for as long as the application remains installed. We have no access to your records and cannot restore them if deleted.</p>
+
+        <h3>6.2. Security</h3>
+        <p>Because Namaz Counter operates without network communication, your data is inherently protected from online security breaches, packet sniffing, and unauthorized server access. Local databases are isolated within Android&rsquo;s process sandboxing.</p>
+
+        <h3>6.3. User Data Control &amp; Deletion (How to Erase Data)</h3>
+        <p>Users have complete sovereignty to delete their data at any time:</p>
+        <ol>
+          <li><strong>Delete Profiles:</strong> You can delete any profile and its associated attendance records and photos directly within the app&rsquo;s Profile Management screen.</li>
+          <li><strong>Reset Settings:</strong> You can reset all application preferences in <em>Settings &gt; Advanced &gt; Restore Default Settings</em>.</li>
+          <li><strong>Purge All Data via Android:</strong> Navigate to your device&rsquo;s <strong>Settings &gt; Apps &gt; Namaz Counter &gt; Storage &amp; cache &gt; Clear Storage / Clear Data</strong> to instantaneously purge all databases, settings, and photos.</li>
+          <li><strong>Uninstall the App:</strong> Uninstalling Namaz Counter instructs the Android operating system to immediately and irreversibly delete all application data, private databases, photos, and cached files.</li>
+        </ol>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>👶</span> 7. Children&rsquo;s Privacy and Family Safety</h2>
+        <p>Namaz Counter is a family-oriented, wholesome worship companion designed to help Muslims of all ages, including children and youth, learn and track their prayers.</p>
+        <ul>
+          <li><strong>No Personal Information from Children:</strong> In strict compliance with the Children&rsquo;s Online Privacy Protection Act (COPPA), GDPR-K, and Google Play Families Policy, we do not collect personal information from anyone, including children under 13.</li>
+          <li><strong>Safe Family Environment:</strong> The app is completely free from advertisements, objectionable content, external social networking, and in-app purchases.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>📝</span> 8. Changes to This Privacy Policy</h2>
+        <p>We may periodically update this Privacy Policy to reflect updates to Android operating system requirements or Google Play Developer Policies. Any revisions will be published immediately on this official URL:</p>
+        <p><a href="https://nazimshehzad2012.github.io/namaz-counter-privacy/" target="_blank" rel="noopener"><strong>https://nazimshehzad2012.github.io/namaz-counter-privacy/</strong></a></p>
+        <p>The &ldquo;Effective Date&rdquo; displayed at the top indicates when the current version took effect.</p>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>📬</span> 9. Developer Identity and Contact Information</h2>
+        <p>If you have any questions, feedback, or concerns regarding this Privacy Policy or your data rights, please contact our development team directly:</p>
+        <ul>
+          <li><strong>Developer / Organization:</strong> Dastak Do</li>
+          <li><strong>Application:</strong> Namaz Counter (<code>pk.namazcounter.app</code>)</li>
+          <li><strong>Developer Email:</strong> <a href="mailto:dev@namazcounter.app">dev@namazcounter.app</a></li>
+          <li><strong>GitHub Policy Repository:</strong> <a href="https://github.com/NAZIMSHEHZAD2012/namaz-counter-privacy" target="_blank" rel="noopener">https://github.com/NAZIMSHEHZAD2012/namaz-counter-privacy</a></li>
+        </ul>
+      </section>
+    `;
+
+    const contentUr = `
+      <section class="policy-section">
+        <h2><span>📌</span> ۱. تعارف اور بنیادی اصول</h2>
+        <p><strong>نماز کاؤنٹر</strong> (&ldquo;ہم&rdquo;، &ldquo;ہماری ایپ&rdquo;) میں خوش آمدید، جسے <strong>دستک دو (Dastak Do)</strong> نے تیار کیا ہے۔ نماز کاؤنٹر ایک جدید، آف لائن اور اسلامی عبادات کی نگرانی کے لیے بنائی گئی پرائیویسی دوست ایپ ہے، جس کا مقصد مسلمانوں کو پنجگانہ نمازوں کی پابندی، تسلسل اور درست اوقات معلوم کرنے میں مدد فراہم کرنا ہے۔</p>
+        
+        <div class="alert-box">
+          <strong>بنیادی پرائیویسی اصول:</strong> عبادات بندے اور اس کے رب کے درمیان ایک نجی اور مقدس معاملہ ہیں۔ ہم صارف کی پرائیویسی کو ایک امانت سمجھتے ہیں۔ نماز کاؤنٹر صارف کا کوئی بھی ذاتی ڈیٹا یا نمازوں کا ریکارڈ نہ تو حاصل کرتا ہے، نہ کسی سرور پر بھیجتا ہے اور نہ ہی فروخت کرتا ہے۔
+        </div>
+
+        <p>ایپ کو مکمل طور پر <strong>مقامی اور آف لائن (100% Local-First)</strong> طرز پر ڈیزائن کیا گیا ہے۔ اس میں کسی اکاؤنٹ، رجسٹریشن یا لاگ ان کی قطعی ضرورت نہیں ہے۔ ایپ کی تمام خصوصیات بغیر انٹرنیٹ کے بخوبی کام کرتی ہیں۔</p>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🚫</span> ۲. وہ معلومات جو ہم اکٹھی نہیں کرتے</h2>
+        <p>گوگل پلے اسٹور (Google Play Console) کی پالیسیوں کی پاسداری کرتے ہوئے ہم واضح طور پر بتاتے ہیں کہ ہم درج ذیل معلومات کبھی حاصل نہیں کرتے:</p>
+        <ul>
+          <li><strong>کوئی ذاتی شناختی کوائف نہیں:</strong> ہم نام، ای میل، فون نمبر، شناختی کارڈ یا پتہ طلب نہیں کرتے۔</li>
+          <li><strong>کوئی پاس ورڈ یا لاگ ان نہیں:</strong> ایپ میں کسی رجسٹریشن یا اکاؤنٹ کی ضرورت نہیں ہے۔</li>
+          <li><strong>کوئی مالیاتی معلومات نہیں:</strong> ایپ مکمل مفت ہے، اس میں کوئی بینک کارڈ یا ان-ایپ خریداری کا نظام نہیں ہے۔</li>
+          <li><strong>کوئی ڈیوائس آئی ڈی یا ٹریکنگ نہیں:</strong> ہم ایڈورٹائزنگ آئی ڈی (AAID)، IMEI نمبر یا MAC ایڈریس اکٹھا نہیں کرتے۔</li>
+          <li><strong>کوئی بیرونی اینالیٹکس نہیں:</strong> ایپ میں فیس بک، گوگل اینالیٹکس یا فائر بیس کا کوئی ٹریکر شامل نہیں ہے۔</li>
+          <li><strong>کوئی اشتہاری نیٹ ورک نہیں:</strong> ایپ میں کوئی اشتہار (Ads) نہیں دکھائے جاتے۔</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>💾</span> ۳. وہ معلومات جو صرف آپ کے فون پر رہتی ہیں</h2>
+        <p>نماز کاؤنٹر میں استعمال ہونے والا تمام ڈیٹا صرف آپ کے فون کی محفوظ اندرونی میموری میں رہتا ہے اور انٹرنیٹ پر نہیں جاتا:</p>
+
+        <h3>۳.۱. پروفائل اور تصویر</h3>
+        <p>صارف اپنے یا اپنے اہل خانہ کے لیے الگ الگ پروفائلز بنا سکتا ہے۔ ہر پروفائل میں نام، پسندیدہ رنگ، ایموجی اور اختیاری تصویر شامل کی جا سکتی ہے۔ تصویر اینڈرائیڈ کے محفوظ فوٹو پکر سے چنی جاتی ہے اور فون کے پرائیویٹ فولڈر میں محفوظ ہوتی ہے۔ یہ تصویر کبھی کسی سرور پر اپلوڈ نہیں ہوتی۔</p>
+
+        <h3>۳.۲. نمازوں کا ریکارڈ اور حاضری</h3>
+        <p>پانچوں فرض نمازوں (فجر، ظہر، عصر، مغرب، عشاء)، سنن، وتر، تکبیرِ اولیٰ، تسلسل (Streaks) اور پوائنٹس کا تمام ریکارڈ فون کی مقامی SQLite ڈیٹا بیس میں محفوظ رہتا ہے۔</p>
+
+        <h3>۳.۳. لوکیشن (مقام) اور اوقاتِ نماز کا حساب</h3>
+        <p>نماز کاؤنٹر لوکیشن کا استعمال صرف اور صرف نمازوں کے درست فلکیاتی اوقات (طلوع و غروب اور سورج کے زاویوں) کا حساب لگانے کے لیے کرتا ہے۔</p>
+        <ul>
+          <li><strong>صرف سامنے کا استعمال:</strong> لوکیشن صرف اس وقت حاصل کی جاتی ہے جب صارف ترتیبات میں جا کر خود "میرا مقام استعمال کریں" کا انتخاب کرے۔</li>
+          <li><strong>پس منظر (Background) میں ممانعت:</strong> ایپ پس منظر میں کبھی بھی آپ کے مقام کو ٹریک نہیں کرتی۔</li>
+          <li><strong>انٹرنیٹ پر عدم ترسیل:</strong> لوکیشن کے نقاط فون کی لوکل میموری میں محفوظ رہتے ہیں اور کبھی باہر نہیں بھیجے جاتے۔</li>
+          <li><strong>آف لائن متبادل:</strong> لوکیشن کی اجازت دینا اختیاری ہے۔ صارف بغیر جی پی ایس آن کیے آف لائن فہرست سے اپنا شہر منتخب کر سکتا ہے یا خود دستی طور پر نقاط درج کر سکتا ہے۔</li>
+        </ul>
+
+        <h3>۳.۴. آڈیو اور اذان کی آوازیں</h3>
+        <p>ایپ میں پہلے سے اذان کی آوازیں شامل ہیں۔ صارف اپنی پسندیدہ اذان یا آڈیو بھی فون سے شامل کر سکتا ہے جو ایپ کے اندرونی فولڈر میں محفوظ رہتی ہے۔</p>
+
+        <h3>۳.۵. بیک اپ اور پی ڈی ایف رپورٹس</h3>
+        <p>صارف اپنے ریکارڈ کا لوکل بیک اپ بنا سکتا ہے اور نمازوں کا ماہانہ کارڈ پی ڈی ایف کی شکل میں فون پر برآمد کر سکتا ہے۔ یہ سارا کام بغیر انٹرنیٹ کے فون پر انجام پاتا ہے۔</p>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🔑</span> ۴. اینڈرائیڈ اجازتیں اور ان کا جواز</h2>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>اجازت کا نام</th>
+                <th>تکنیکی نام</th>
+                <th>مقصد اور صارف کا فائدہ</th>
+                <th>حیثیت</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>درست الارم</strong></td>
+                <td><code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>نماز اور اذان کے عین وقت پر الارم بجانا۔</td>
+                <td>سسٹم</td>
+              </tr>
+              <tr>
+                <td><strong>نوٹیفکیشنز</strong></td>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>نماز کے وقت سکرین پر الرٹ اور روزانہ کا پیغام دکھانا۔</td>
+                <td>اختیاری</td>
+              </tr>
+              <tr>
+                <td><strong>میڈیا سروس</strong></td>
+                <td><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+                <td>اذان کے دوران آواز کو مکمل اور بغیر رکاوٹ کے چلانا۔</td>
+                <td>سسٹم</td>
+              </tr>
+              <tr>
+                <td><strong>درست لوکیشن</strong></td>
+                <td><code>ACCESS_FINE_LOCATION</code></td>
+                <td>جی پی ایس کے ذریعے انتہائی درست اوقاتِ نماز معلوم کرنا۔</td>
+                <td>اختیاری</td>
+              </tr>
+              <tr>
+                <td><strong>تقریبی لوکیشن</strong></td>
+                <td><code>ACCESS_COARSE_LOCATION</code></td>
+                <td>شہر کی لوکیشن کے ذریعے اوقاتِ نماز کا حساب لگانا۔</td>
+                <td>اختیاری</td>
+              </tr>
+              <tr>
+                <td><strong>فون ری اسٹارٹ</strong></td>
+                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>فون ری اسٹارٹ ہونے پر الارم کے شیڈول کو خودکار بحال کرنا۔</td>
+                <td>سسٹم</td>
+              </tr>
+              <tr>
+                <td><strong>وائبریشن</strong></td>
+                <td><code>VIBRATE</code></td>
+                <td>نماز کے وقت فون پر تھرتھراہٹ پیدا کرنا۔</td>
+                <td>سسٹم</td>
+              </tr>
+              <tr>
+                <td><strong>ویک لاک</strong></td>
+                <td><code>WAKE_LOCK</code></td>
+                <td>الارم کے وقت فون کو وقت پر بیدار کرنا۔</td>
+                <td>سسٹم</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🤝</span> ۵. تیسرے فریق اور ڈیٹا کی عدم فراہمی</h2>
+        <p>نماز کاؤنٹر کی پالیسی انتہائی واضح ہے:</p>
+        <ul>
+          <li><strong>کوئی ڈیٹا شیئرنگ نہیں:</strong> ہم صارف کا کوئی بھی ڈیٹا کسی تیسرے فریق، اشتہاری کمپنی یا سرور کو فراہم نہیں کرتے۔</li>
+          <li><strong>کوئی بیرونی ٹریکنگ کوڈ نہیں:</strong> ایپ میں کوئی ایسا کوڈ شامل نہیں جو آپ کی سرگرمیوں کو نوٹ کرے۔</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>🗑️</span> ۶. ڈیٹا کا تحفظ اور مٹانے کا مکمل اختیار</h2>
+        <h3>۶.۱. ڈیٹا پر صارف کا مکمل کنٹرول</h3>
+        <p>آپ جب چاہیں اپنے ڈیٹا کو مکمل طور پر مٹا سکتے ہیں:</p>
+        <ol>
+          <li><strong>پروفائل ڈیلیٹ کرنا:</strong> ایپ میں پروفائلز اسکرین میں جا کر کسی بھی پروفائل اور اس کا تمام ریکارڈ فوری حذف کیا جا سکتا ہے۔</li>
+          <li><strong>سیٹنگ ری سیٹ:</strong> ترتیبات میں جا کر اصل سیٹنگ بحال کی جا سکتی ہے۔</li>
+          <li><strong>ڈیٹا مکمل صاف کرنا:</strong> فون کی سیٹنگز میں جائیں: <strong>Settings &gt; Apps &gt; Namaz Counter &gt; Storage &gt; Clear Storage / Clear Data</strong>۔ اس سے تمام ڈیٹا فوری صاف ہو جائے گا۔</li>
+          <li><strong>ایپ ان انسٹال کرنا:</strong> ایپ کو فون سے ان انسٹال کرنے پر اینڈرائیڈ آپریٹنگ سسٹم تمام ڈیٹا، تصاویر اور ڈیٹا بیس کو ہمیشہ کے لیے خودکار طور پر ختم کر دیتا ہے۔</li>
+        </ol>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>👶</span> ۷. بچوں کی پرائیویسی اور فیملی تحفظ</h2>
+        <p>نماز کاؤنٹر بچوں سمیت تمام اہل خانہ کے لیے ایک پاکیزہ، محفوظ اور تعلیمی ماحول فراہم کرتا ہے:</p>
+        <ul>
+          <li><strong>بچوں کا ڈیٹا جمع نہیں ہوتا:</strong> ایپ بچوں کے تحفظ کے بین الاقوامی قوانین (COPPA اور گوگل پلے فیملیز پالیسی) پر مکمل عمل پیرا ہے۔</li>
+          <li><strong>مکمل محفوظ:</strong> ایپ میں کوئی اشتہار یا غیر مناسب مواد شامل نہیں ہے۔</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>📝</span> ۸. پالیسی میں تبدیلیاں</h2>
+        <p>اگر ایپ میں کوئی نئی خصوصیت شامل کی گئی تو یہ پالیسی اپ ڈیٹ ہو سکتی ہے۔ تازہ ترین پالیسی ہمیشہ اس سرکاری لنک پر دستیاب رہے گی:</p>
+        <p><a href="https://nazimshehzad2012.github.io/namaz-counter-privacy/" target="_blank" rel="noopener"><strong>https://nazimshehzad2012.github.io/namaz-counter-privacy/</strong></a></p>
+      </section>
+
+      <section class="policy-section">
+        <h2><span>📬</span> ۹. رابطہ اور ڈویلپر کی معلومات</h2>
+        <p>پرائیویسی پالیسی یا ایپ کے متعلق کسی بھی سوال کے لیے ہم سے رابطہ فرمائیں:</p>
+        <ul>
+          <li><strong>ڈویلپر:</strong> دستک دو (Dastak Do)</li>
+          <li><strong>ایپ:</strong> نماز کاؤنٹر (<code>pk.namazcounter.app</code>)</li>
+          <li><strong>رابطہ ای میل:</strong> <a href="mailto:dev@namazcounter.app">dev@namazcounter.app</a></li>
+          <li><strong>گٹ ہب کوڈ لنک:</strong> <a href="https://github.com/NAZIMSHEHZAD2012/namaz-counter-privacy" target="_blank" rel="noopener">https://github.com/NAZIMSHEHZAD2012/namaz-counter-privacy</a></li>
+        </ul>
+      </section>
+    `;
+
+    function switchLanguage(lang) {
+      const docBody = document.getElementById('docBody');
+      const btnEn = document.getElementById('btnEn');
+      const btnUr = document.getElementById('btnUr');
+      const policyContent = document.getElementById('policyContent');
+      const appTitle = document.getElementById('appTitle');
+
+      if (lang === 'ur') {
+        docBody.className = 'lang-ur';
+        docBody.setAttribute('dir', 'rtl');
+        docBody.setAttribute('lang', 'ur');
+        btnUr.classList.add('active');
+        btnEn.classList.remove('active');
+        appTitle.textContent = 'نماز کاؤنٹر (Namaz Counter)';
+        
+        document.getElementById('lblDev').textContent = 'ڈویلپر';
+        document.getElementById('lblPackage').textContent = 'ایپلیکیشن آئی ڈی';
+        document.getElementById('lblDate').textContent = 'تاریخِ نفاذ';
+        document.getElementById('valDate').textContent = '26 نومبر 2026';
+        document.getElementById('lblContact').textContent = 'رابطہ ای میل';
+
+        document.getElementById('gTitle1').textContent = 'صفر ڈیٹا اکٹھا کرنا';
+        document.getElementById('gDesc1').textContent = 'آپ کے فون سے کوئی ڈیٹا باہر نہیں جاتا۔ ہمارا کوئی کلاؤڈ سرور نہیں ہے۔';
+        document.getElementById('gTitle2').textContent = 'کوئی اشتہار یا ٹریکر نہیں';
+        document.getElementById('gDesc2').textContent = 'ایپ میں کوئی کمرشل اشتہار، اینالیٹکس یا فیس بک SDK شامل نہیں ہے۔';
+        document.getElementById('gTitle3').textContent = '100% آف لائن';
+        document.getElementById('gDesc3').textContent = 'نمازوں کا ریکارڈ اور اوقات کا حساب خالصتاً آپ کے اپنے موبائل پر ہوتا ہے۔';
+        document.getElementById('gTitle4').textContent = 'بچوں اور فیملی کے لیے محفوظ';
+        document.getElementById('gDesc4').textContent = 'گوگل پلے فیملیز پالیسی اور COPPA کے عین مطابق، ہر عمر کے لیے محفوظ۔';
+
+        policyContent.innerHTML = contentUr;
+      } else {
+        docBody.className = 'lang-en';
+        docBody.setAttribute('dir', 'ltr');
+        docBody.setAttribute('lang', 'en');
+        btnEn.classList.add('active');
+        btnUr.classList.remove('active');
+        appTitle.textContent = 'Namaz Counter';
+
+        document.getElementById('lblDev').textContent = 'Developer Identity';
+        document.getElementById('lblPackage').textContent = 'Application ID';
+        document.getElementById('lblDate').textContent = 'Effective Date';
+        document.getElementById('valDate').textContent = 'November 26, 2026';
+        document.getElementById('lblContact').textContent = 'Official Contact';
+
+        document.getElementById('gTitle1').textContent = 'Zero Data Collection';
+        document.getElementById('gDesc1').textContent = 'No data leaves your phone. We operate zero cloud servers and do not gather personal records.';
+        document.getElementById('gTitle2').textContent = 'No Ads or Trackers';
+        document.getElementById('gDesc2').textContent = 'Free from advertising networks, Firebase Analytics, Facebook SDK, and commercial tracking.';
+        document.getElementById('gTitle3').textContent = '100% Offline-First';
+        document.getElementById('gDesc3').textContent = 'Prayer records, profiles, and accurate solar time calculations execute purely on your device hardware.';
+        document.getElementById('gTitle4').textContent = 'Family & Kids Safe';
+        document.getElementById('gDesc4').textContent = 'Compliant with COPPA and Google Play Families Policy. Completely private and safe for all ages.';
+
+        policyContent.innerHTML = contentEn;
+      }
+
+      try {
+        localStorage.setItem('namaz_counter_policy_lang', lang);
+      } catch (e) {}
+    }
+
+    // Initialize from URL parameter or saved preference, default to English
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramLang = urlParams.get('lang');
+      let preferredLang = 'en';
+      if (paramLang === 'ur' || paramLang === 'en') {
+        preferredLang = paramLang;
+      } else {
+        try {
+          const saved = localStorage.getItem('namaz_counter_policy_lang');
+          if (saved === 'ur' || saved === 'en') preferredLang = saved;
+        } catch (e) {}
+      }
+      switchLanguage(preferredLang);
+    });
+  </script>
+</body>
+</html>
